@@ -1,0 +1,142 @@
+{
+  "model": "lerobot/smolvla_base",
+  "dataset": "lerobot/svla_so101_pickplace",
+  "episode": 0,
+  "task": "pink lego brick into the transparent box",
+  "seed": 1,
+  "parameters_million": 450.0,
+  "predicted_chunk_shape": [
+    50,
+    6
+  ],
+  "joint_names": [
+    "shoulder_pan.pos",
+    "shoulder_lift.pos",
+    "elbow_flex.pos",
+    "wrist_flex.pos",
+    "wrist_roll.pos",
+    "gripper.pos"
+  ],
+  "mean_seconds_per_chunk": 0.544,
+  "mean_model_error": 13.24,
+  "mean_stand_still_error": 8.1,
+  "device": "NVIDIA GeForce GTX 1650 Ti",
+  "peak_gpu_memory_gb": 1.88,
+  "versions": {
+    "lerobot": "0.7.1",
+    "torch": "2.15.0",
+    "transformers": "5.22.2"
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "seconds": 0.538,
+      "model_error": 11.94,
+      "stand_still_error": 0.75,
+      "first_predicted_action": [
+        8.05,
+        -89.18,
+        94.53,
+        75.77,
+        -46.6,
+        1.25
+      ],
+      "first_recorded_action": [
+        1.91,
+        -99.41,
+        99.54,
+        74.84,
+        -48.52,
+        1.62
+      ]
+    },
+    {
+      "frame": 63,
+      "seconds": 0.521,
+      "model_error": 9.24,
+      "stand_still_error": 6.03,
+      "first_predicted_action": [
+        6.17,
+        -99.79,
+        93.67,
+        75.6,
+        -43.85,
+        0.79
+      ],
+      "first_recorded_action": [
+        1.91,
+        -99.41,
+        99.54,
+        74.84,
+        -48.52,
+        1.62
+      ]
+    },
+    {
+      "frame": 126,
+      "seconds": 0.521,
+      "model_error": 14.84,
+      "stand_still_error": 6.34,
+      "first_predicted_action": [
+        14.99,
+        -21.36,
+        47.28,
+        50.61,
+        -47.38,
+        20.37
+      ],
+      "first_recorded_action": [
+        11.84,
+        -9.39,
+        34.18,
+        52.23,
+        -48.62,
+        20.71
+      ]
+    },
+    {
+      "frame": 189,
+      "seconds": 0.535,
+      "model_error": 15.76,
+      "stand_still_error": 12.1,
+      "first_predicted_action": [
+        38.98,
+        -24.28,
+        41.24,
+        65.95,
+        -39.69,
+        0.94
+      ],
+      "first_recorded_action": [
+        48.97,
+        -26.06,
+        35.18,
+        73.23,
+        -36.36,
+        1.0
+      ]
+    },
+    {
+      "frame": 253,
+      "seconds": 0.604,
+      "model_error": 14.43,
+      "stand_still_error": 15.3,
+      "first_predicted_action": [
+        13.94,
+        -48.64,
+        57.05,
+        70.3,
+        -58.24,
+        0.03
+      ],
+      "first_recorded_action": [
+        9.34,
+        -53.35,
+        59.58,
+        64.64,
+        -58.88,
+        1.24
+      ]
+    }
+  ]
+}
